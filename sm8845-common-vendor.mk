@@ -388,7 +388,6 @@ PRODUCT_PACKAGES += \
     libintervmipc \
     libizat_client_api \
     libizat_core \
-    libjc_keymint-thales \
     libjc_keymint_transport-thales \
     libjc_weaver_transport \
     libjnihelper \
