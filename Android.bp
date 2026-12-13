@@ -5337,38 +5337,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libjc_keymint_transport-thales",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libjc_keymint_transport-thales.so",
-            ],
-            shared_libs: [
-                "libbinder",
-                "libbase",
-                "liblog",
-                "libbinder_ndk",
-                "android.se.omapi-V1-ndk",
-                "libhardware",
-                "libcutils",
-                "android.hardware.secure_element-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libjc_weaver_transport",
     owner: "motorola",
     strip: {
@@ -21259,14 +21227,6 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "android.hardware.security.keymint-service.strongbox-thales.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.keymint-service.strongbox-thales.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
 
 prebuilt_etc_xml {
     name: "android.hardware.security.onekeymint-service-qti.xml",
@@ -21277,23 +21237,7 @@ prebuilt_etc_xml {
     soc_specific: true,
 }
 
-prebuilt_etc_xml {
-    name: "android.hardware.security.sharedsecret-service.strongbox-thales.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.security.sharedsecret-service.strongbox-thales.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
 
-prebuilt_etc_xml {
-    name: "android.hardware.weaver-service.thales.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.weaver-service.thales.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
 
 prebuilt_etc_xml {
     name: "bluetooth_hci.xml",
