@@ -22638,6 +22638,54 @@ cc_prebuilt_binary {
 }
 
 sh_binary {
+    name: "init.kernel.init_boot-memory",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.init_boot-memory.sh",
+    filename: "init.kernel.init_boot-memory.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-alor",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-alor.sh",
+    filename: "init.kernel.post_boot-alor.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-alor_5_1",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-alor_5_1.sh",
+    filename: "init.kernel.post_boot-alor_5_1.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-alor_5_2",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-alor_5_2.sh",
+    filename: "init.kernel.post_boot-alor_5_2.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-alor_6_1",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-alor_6_1.sh",
+    filename: "init.kernel.post_boot-alor_6_1.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-alor_default_6_2",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-alor_default_6_2.sh",
+    filename: "init.kernel.post_boot-alor_default_6_2.sh",
+    soc_specific: true,
+}
+
+sh_binary {
     name: "init.kernel.post_boot-canoe",
     owner: "motorola",
     src: "proprietary/vendor/bin/init.kernel.post_boot-canoe.sh",
@@ -22674,6 +22722,14 @@ sh_binary {
     owner: "motorola",
     src: "proprietary/vendor/bin/init.kernel.post_boot-canoe_default_6_2.sh",
     filename: "init.kernel.post_boot-canoe_default_6_2.sh",
+    soc_specific: true,
+}
+
+sh_binary {
+    name: "init.kernel.post_boot-memory",
+    owner: "motorola",
+    src: "proprietary/vendor/bin/init.kernel.post_boot-memory.sh",
+    filename: "init.kernel.post_boot-memory.sh",
     soc_specific: true,
 }
 
