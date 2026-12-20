@@ -313,6 +313,7 @@ PRODUCT_PACKAGES += \
     libadsp_default_listener \
     libadsprpc \
     libagm \
+    libagmipcservice \
     libar-pal \
     libarmemlog \
     libaualgo_arp_component \
@@ -972,6 +973,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.rcsuce-V1.2-java \
     vendor.qti.ims.rcsuceaidlservice-V1-java \
     vendor.qti.imsdatachannel \
+    Manifest_IAGM.xml \
     android.hardware.drm-service.xml \
     android.hardware.gatekeeper-service-qti.xml \
     android.hardware.gnss-aidl-service-qti.xml \
