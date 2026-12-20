@@ -321,6 +321,7 @@ PRODUCT_PACKAGES += \
     libaualgo_azp_wrapper \
     libaualgo_foundation \
     libaudio_log_utils \
+    libaw-utils \
     libbacklight-calib \
     libbatching \
     libbluetooth_audio_session_aidl_qti \
@@ -349,6 +350,8 @@ PRODUCT_PACKAGES += \
     libcplc_matcher \
     libdapparamstorage \
     libdataitems \
+    libdev_bt \
+    libdev_speaker \
     libdiag \
     libdigital-dimming \
     libdisp-aba \
@@ -543,6 +546,13 @@ PRODUCT_PACKAGES += \
     libsensinghubsession \
     libsensorcal \
     libsensorslog \
+    libsession_ar \
+    libsession_compress \
+    libsession_compress_config \
+    libsession_pcm \
+    libsession_pcm_config \
+    libsession_voice \
+    libsession_voice_config \
     libshsc \
     libsi \
     libslimclient \
@@ -562,6 +572,8 @@ PRODUCT_PACKAGES += \
     libspl \
     libssc_default_listener \
     libstnfc-streset \
+    libstream_compress \
+    libstream_pcm \
     libstreamparser \
     libsubsystem_control \
     libsuidlookup \
@@ -575,6 +587,7 @@ PRODUCT_PACKAGES += \
     libsystem_health_mon2 \
     libtestutils \
     libtextclassifier_hash_vendor \
+    libtfa_utils \
     libtflite_vendor \
     libthermalclient \
     libthreadutils \
