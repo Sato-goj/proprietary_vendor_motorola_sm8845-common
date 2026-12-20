@@ -612,7 +612,7 @@ cc_prebuilt_library_shared {
                 "android.se.omapi-V1-ndk",
                 "android.hardware.secure_element-V1-ndk",
                 "libcutils",
-                "libjc_weaver_transport_vendor",
+                "libjc_weaver_transport-moto",
                 "libhardware",
                 "libhidlbase",
                 "libutils",
@@ -5337,8 +5337,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libjc_weaver_transport_vendor",
-    stem: "libjc_weaver_transport",
+    name: "libjc_weaver_transport-moto",
     owner: "motorola",
     strip: {
         none: true,
@@ -5346,7 +5345,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libjc_weaver_transport.so",
+                "proprietary/vendor/lib64/libjc_weaver_transport-moto.so",
             ],
             shared_libs: [
                 "android.hardware.secure_element-V1-ndk",
