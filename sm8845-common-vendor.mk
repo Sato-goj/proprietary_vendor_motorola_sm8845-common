@@ -388,7 +388,7 @@ PRODUCT_PACKAGES += \
     libintervmipc \
     libizat_client_api \
     libizat_core \
-    libjc_weaver_transport \
+    libjc_weaver_transport_vendor \
     libjnihelper \
     libkcl \
     libkernelmanager \
