@@ -710,6 +710,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss-V8-ndk \
     vendor.qti.gnss-service \
     vendor.qti.hardware.alarm-V1-ndk \
+    vendor.qti.hardware.bluetooth.audio-V2-ndk-moto \
     vendor.qti.hardware.bluetooth.btavsprovider-V1-ndk \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
     vendor.qti.hardware.bttpi-V3-ndk \
