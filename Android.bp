@@ -21293,8 +21293,7 @@ android_app_import {
     name: "QtiTelephony",
     owner: "motorola",
     apk: "proprietary/system_ext/priv-app/QtiTelephony/QtiTelephony.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -21332,8 +21331,7 @@ android_app_import {
     name: "ims",
     owner: "motorola",
     apk: "proprietary/system_ext/priv-app/ims/ims.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
@@ -21345,8 +21343,7 @@ android_app_import {
     name: "qcrilmsgtunnel",
     owner: "motorola",
     apk: "proprietary/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
-    preprocessed: true,
-    presigned: true,
+    certificate: "platform",
     dex_preopt: {
         enabled: false,
     },
