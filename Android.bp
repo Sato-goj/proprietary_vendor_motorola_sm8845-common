@@ -21588,9 +21588,9 @@ dex_import {
 }
 
 prebuilt_etc_xml {
-    name: "Manifest_IAGM.xml",
+    name: "Manifest_IAGM-moto.xml",
     owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/Manifest_IAGM.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/Manifest_IAGM-moto.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
