@@ -29,7 +29,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/vendor.qti.ims.rcsservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/vendor.qti.ims.rcsservice.xml \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/vendor.qti.imsdatachannel.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/vendor.qti.imsdatachannel.xml \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml \
-    vendor/motorola/sm8845-common/proprietary/system_ext/etc/public.libraries-qti.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-qti.txt \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/qspa/qspa_default.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/qspa/qspa_default.rc \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/seccomp_policy/wfdservice64.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice64.policy \
     vendor/motorola/sm8845-common/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
@@ -130,10 +129,14 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vendor.zuialarm.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.zuialarm.hardware.alarm-service.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/vppservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vppservice.rc \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/init/wfdvndservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wfdvndservice.rc \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_sku3/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_sku3/video_system_specs.json \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_canoe_v1/video_system_specs.json:$(TARGET_COPY_OUT_VENDOR)/etc/media_canoe_v1/video_system_specs.json \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_canoe_v1.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_performance_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_codecs_performance_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_performance_canoe_v1.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_V1_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml \
+    vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_canoe_sku3.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_sku3.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/media_profiles_canoe_v1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_canoe_v1.xml \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/event.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/event.eai \
     vendor/motorola/sm8845-common/proprietary/vendor/etc/models/acd/music.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/music.eai \
@@ -228,7 +231,6 @@ PRODUCT_PACKAGES += \
     libVkLayer_ADRENO_qprofiler \
     libq3dtools_adreno \
     libq3dtools_esx \
-    ese_weaver_thales \
     android.hardware.bluetooth.audio-impl-qti \
     android.hardware.bluetooth.lmp_event-impl-qti \
     android.hardware.bluetooth.ranging@aidl-impl-qti \
@@ -392,7 +394,6 @@ PRODUCT_PACKAGES += \
     libintervmipc \
     libizat_client_api \
     libizat_core \
-    libjc_weaver_transport-moto \
     libjnihelper \
     libkcl \
     libkernelmanager \
@@ -1035,10 +1036,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.keymaster@4.0-service-qti \
     android.hardware.secure_element-service.qti \
-    android.hardware.security.keymint-service.strongbox-thales \
     android.hardware.security.onekeymint-service-qti \
-    android.hardware.sensors-service.multihal \
-    android.hardware.weaver-service.thales \
     motorola.hardware.sensorext-service \
     qconfigservice \
     qcrilNrd \
@@ -1066,8 +1064,10 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-canoe_default_6_2 \
     init.kernel.post_boot-memory \
     init.kernel.post_boot \
+    init.qcrild \
     init.qcom.sensors \
     init.qti.ese.strongbox \
+    start_subsys \
     init.qti.kernel \
     init.qti.keymaster \
     init.qti.media \
