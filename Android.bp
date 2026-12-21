@@ -6462,7 +6462,7 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcutils",
                 "libsysutils",
-                "libsensorndkbridge",
+                "libsensorndkbridge-moto",
                 "libqmimotext",
                 "vendor.qti.hardware.bluetooth_sar-V1-ndk",
                 "android.hardware.bluetooth@1.0-impl-qti",
@@ -10140,6 +10140,35 @@ cc_prebuilt_library_shared {
                 "libsensinghubapi",
                 "libsensinghubapi-prop",
                 "libsuidlookup",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libsensorndkbridge-moto",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libsensorndkbridge-moto.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libbinder_ndk",
+                "libutils",
+                "android.frameworks.sensorservice-V1-ndk",
+                "android.hardware.sensors-V3-ndk",
                 "libc++",
                 "libc",
                 "libm",

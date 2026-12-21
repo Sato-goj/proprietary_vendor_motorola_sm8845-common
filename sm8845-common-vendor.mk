@@ -546,6 +546,7 @@ PRODUCT_PACKAGES += \
     libsensinghubapi \
     libsensinghubsession \
     libsensorcal \
+    libsensorndkbridge-moto \
     libsensorslog \
     libsession_ar \
     libsession_compress \
