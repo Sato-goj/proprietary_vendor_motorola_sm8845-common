@@ -240,6 +240,9 @@ PRODUCT_PACKAGES += \
     audio.primary.default \
     audio_radar.primary.default \
     libEseUtils \
+    libaudiocorehal.default \
+    libaudiocorehal.qti \
+    libaudioeffecthal.qti \
     libqtigatekeeper \
     mbedtls_qti \
     motorola.hardware.audio.radar2-impl \
@@ -324,6 +327,7 @@ PRODUCT_PACKAGES += \
     libaualgo_azp_wrapper \
     libaualgo_foundation \
     libaudio_log_utils \
+    libaudioserviceexampleimpl \
     libaw-utils \
     libbacklight-calib \
     libbatching \
